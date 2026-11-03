@@ -32,11 +32,11 @@ window.addEventListener('scroll', () => {
 
 // ===== TYPING ANIMATION =====
 const titles = [
-  'Information Systems & Technologies Student',
-  'Python Developer',
-  'SQL & PostgreSQL Enthusiast',
-  'Telegram Bot Developer',
-  'Backend Developer'
+  'Junior Data Engineer',
+  'ETL & Data Pipeline Builder',
+  'SQL & PostgreSQL Specialist',
+  'Python Data Processing',
+  'Information Systems Student'
 ];
 let titleIndex = 0, charIndex = 0, isDeleting = false;
 const typingEl = document.getElementById('typingText');
